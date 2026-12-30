@@ -34,3 +34,6 @@ Thumbs.db
 /DOCKER.md
 /sail
 /vite.docker.js
+
+/context_erp_raw
+/docs/context_erp_discussion.md
