@@ -35,5 +35,7 @@ Thumbs.db
 /sail
 /vite.docker.js
 
+# Dokumen internal (jangan di-publish)
+/docs/KP Latief
 /context_erp_raw
 /docs/context_erp_discussion.md
